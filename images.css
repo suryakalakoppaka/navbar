@@ -1,0 +1,33 @@
+.maincontainer{ 
+           position:relative;
+           height:800px;
+           width: 850px;
+           border:2px solid;
+}
+.firstcontainer,.secondcontainer{
+              position:relative;
+              height:350px;
+              width:800px;
+              padding:3px;
+              display: inline-block;
+              border:2px solid;
+              margin:0;
+              justify-content: center;
+}
+.item1,.item2,.item3,.item4{
+               /* position:relative; */
+               height:200px;
+               width:200px;
+               /* display: inline-block; */
+               padding:2px;
+               margin:0;
+               border:2px solid;
+               overflow: hidden;
+}
+
+img{
+    height:100%;
+    width:100%;
+    padding:3px;
+    object-fit: cover;
+}
